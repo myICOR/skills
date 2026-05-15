@@ -25,6 +25,9 @@ myicor skill add                 # defaults to myicor/skills
 | Skill | What it does |
 |---|---|
 | [`myicor-cli-quickstart`](./skills/myicor-cli-quickstart/SKILL.md) | Teaches AI agents how to authenticate the user with the myICOR CLI and call `auth login`, `auth whoami`, `mcp status`, and `skill add`. |
+| [`myicor-tools-audit`](./skills/myicor-tools-audit/SKILL.md) | Audits the user's myICOR tool stack for coverage gaps, weak areas, and recommended next lessons via `myicor tools audit`. |
+| [`myicor-learn-search`](./skills/myicor-learn-search/SKILL.md) | Searches the myICOR learning library of articles, videos, and podcasts via `myicor learn search`. |
+| [`myicor-lessons-find`](./skills/myicor-lessons-find/SKILL.md) | Semantic search across myICOR course lessons via `myicor lessons find`. Ships in CLI v1.1. |
 
 More coming. Inner-Circle-only skills live in the private companion repo
 `myicor/skills-inner-circle` and are gated by GitHub access.
